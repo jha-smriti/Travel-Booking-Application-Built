@@ -307,7 +307,7 @@ async def get_hotel_rooms(hotel_id: str):
 
 # Search Routes
 @api_router.post("/search", response_model=Dict[str, Any])
-async def search_hotels(search_query: SearchQuery, current_user: Optional[User] = Depends(get_current_user)):
+async def search_hotels(search_query: SearchQuery, current_user: Optional[User] = Depends(get_current_user_optional)):
     # Save search query for analytics
     search_dict = search_query.dict()
     if current_user:
