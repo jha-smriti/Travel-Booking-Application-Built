@@ -668,8 +668,7 @@ const SearchPage = () => {
                     </div>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
+              </Card>
           ))}
         </div>
       )}
